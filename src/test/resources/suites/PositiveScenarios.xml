@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Running Positive Scenarios for login feature">
+
+    <parameter name="browser" value=""/>
+
+    <test name="check Positive Scenarios for login feature in Swaglabs web app">
+        <classes>
+            <class name="testcases.TC01_Login">
+                <methods>
+                    <include name="validateLoginWithValidData_P"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--    <test name="Add random products from landing page">-->
+<!--        <classes>-->
+<!--            <class name="testcases.TC02_AddRandomProducts">-->
+<!--                <methods>-->
+<!--                    <include name="selectRandomProducts_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="Add random products then Remove the selected products from landing page">-->
+<!--        <classes>-->
+<!--            <class name="testcases.TC03_AddThenRemoveSelectedProducts">-->
+<!--                <methods>-->
+<!--                    <include name="addRemoveRandomSelectedProducts_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="View Cart Products">-->
+<!--        <classes>-->
+<!--            <class name="testcases.TC04_ViewCartProducts">-->
+<!--                <methods>-->
+<!--                    <include name="ViewCartProducts_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="Login then Sort the products">-->
+<!--        <classes>-->
+<!--            <class name="testcases.TC05_SortingTheProducts">-->
+<!--                <methods>-->
+<!--                    <include name="sortingTheProducts_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="Add items to cart then Fill Checkout Form">-->
+<!--        <classes>-->
+<!--            <class name="testcases.TC06_FillCheckoutForm">-->
+<!--                <methods>-->
+<!--                    <include name="fillCheckoutForm_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="Create Successful Order then Logout">-->
+<!--        <classes>-->
+<!--            <class name="testcases.TC07_CreateOrderThenLogout">-->
+<!--                <methods>-->
+<!--                    <include name="createOrderThenLogout_P"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+
+</suite>

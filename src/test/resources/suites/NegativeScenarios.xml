@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Running Negative Scenarios for login feature">
+
+    <parameter name="browser" value=""/>
+
+    <test name="check Negative Scenarios for login feature in Swaglabs web app">
+        <classes>
+            <class name="testcases.TC01_Login">
+                <methods>
+                    <exclude name="validateLoginWithValidData_P"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+</suite>
